@@ -428,13 +428,15 @@ nav button:nth-of-type(1){--nk:#f08a1c}nav button:nth-of-type(2){--nk:#0f9db0}na
 <div class="dlg" id="profil" role="dialog" aria-modal="true" aria-labelledby="pfH">
  <form class="box" id="pfForm">
   <h2 id="pfH">Profile Saya</h2>
-  <p>Isi nama dan kelas kamu dulu, ya.</p>
+  <p id="pfSub">Isi nama, kelas, dan sekolahmu dulu, ya.</p>
   <label for="nama">Nama</label>
   <input id="nama" autocomplete="name" placeholder="Tulis namamu" maxlength="40">
   <label for="kelas">Kelas</label>
   <select id="kelas"><option value="">Pilih Kelas</option><option>Kelas I</option><option>Kelas II</option><option>Kelas III</option><option>Kelas IV</option><option>Kelas V</option><option>Kelas VI</option></select>
+  <label for="sekolah">Nama Sekolah</label>
+  <input id="sekolah" autocomplete="organization" placeholder="Contoh: SDN Slipi 15" maxlength="60">
   <p class="err" id="pfErr"></p>
-  <div class="two"><button type="button" class="ghost" id="pfBatal">Batal</button><button type="submit" style="background:var(--pu);color:var(--puink)">Mulai Quiz</button></div>
+  <div class="two"><button type="button" class="ghost" id="pfBatal">Batal</button><button type="submit" id="pfGo" style="background:var(--pu);color:var(--puink)">Mulai Quiz</button></div>
  </form>
 </div>
 <div class="dlg" id="hasil" role="dialog" aria-modal="true" aria-labelledby="hsH">
@@ -542,7 +544,7 @@ const STEPS=[
  ['#3b9bd6','<path d="M3 5.5C3 4.7 3.7 4 4.5 4H10c1 0 1.6.4 2 1 .4-.6 1-1 2-1h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H14c-.8 0-1.3.3-1.6 1h-.8c-.3-.7-.8-1-1.6-1H4.5C3.7 19 3 18.3 3 17.5z"/>','Baca halaman demi halaman','Geser layar atau tekan tombol panah oranye untuk pindah halaman. <em>Kaca pembesar</em> memperbesar gambar, tombol <em>kotak-kotak</em> membuka daftar halaman.'],
  ['#8b62e0','<path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/>','Selesaikan komiknya','Di halaman terakhir, tekan tombol ungu <em>Selesai</em>. Kamu kembali ke halaman tema, dan tombol <em>Kerjakan Quiz</em> di bawah tombol Baca kini terbuka dan berkedip.'],
  ['#7a5af0','<path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1.5 4v2h7V7zm0 4v2h7v-2zm0 4v2h4.5v-2z"/>','Tombol Kerjakan Quiz','Tombol ini ada di halaman tema, tepat di bawah tombol Baca. Sebelum komik selesai dibaca, tombolnya <em>abu-abu dan terkunci</em>. Setelah selesai, tombolnya <em>ungu dan terbuka</em>. Gunakan tombol ini untuk <em>memulai</em> kuis, <em>melanjutkan</em> kuis yang terhenti, atau <em>mengulang</em> kuis untuk menambah bintang tanpa membaca ulang komik.'],
- ['#e0578d','<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-8 1.7-8 5v1h16v-1c0-3.3-4.7-5-8-5z"/>','Isi nama dan kelas','Di halaman tema, tekan <em>Kerjakan Quiz</em>. Tulis namamu, pilih kelas, lalu tekan <em>Mulai Quiz</em>.'],
+ ['#e0578d','<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-8 1.7-8 5v1h16v-1c0-3.3-4.7-5-8-5z"/>','Isi nama, kelas, dan sekolah','Di halaman tema, tekan <em>Kerjakan Quiz</em>. Tulis namamu, pilih kelas, tulis <em>nama sekolah</em>, lalu tekan <em>Mulai Quiz</em>. Nama dan sekolahmu akan tercantum di sertifikat.'],
  ['#f08a1c','<path d="M5 3h11l4 4v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 6v2h8V9zm0 4v2h8v-2zm0 4v2h5v-2z"/>','Kerjakan 10 soal','Pilih satu jawaban di setiap soal. Jawaban benar ditandai <em>hijau</em>, yang salah <em>merah</em>. Skor dan pesan semangat muncul di akhir; tekan <em>Ulangi</em> untuk mencoba lagi.'],
  ['#3fb36b','<path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4v4h4M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>','Koleksi dan Riwayat','<em>Koleksi</em> menyimpan komik yang belum selesai dibaca. <em>Riwayat</em> menyimpan kuis yang belum selesai dan skor yang pernah kamu raih.'],
  ['#d29a00','<path d="M12 2.5 14.9 8.6l6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/>','Kumpulkan bintang','Setiap kuis memberi bintang: skor <em>90–100 = 3 bintang</em>, <em>70–80 = 2 bintang</em>, di bawahnya <em>1 bintang</em>. Bintang terbaikmu tampil di kartu tema. Ulangi kuis untuk menambah bintang.'],
@@ -592,7 +594,7 @@ async function certPNG(){
  x.fillStyle='#4a4560';x.font=N(600,36);x.fillText('Dengan bangga diberikan kepada',W/2,560);
  const nm=S.profil.nama||'Sahabat NusaKids';let fs=110;x.font=F(700,fs);while(x.measureText(nm).width>1500&&fs>60){fs-=6;x.font=F(700,fs)}
  x.fillStyle='#26215c';x.fillText(nm,W/2,690);const nw=Math.min(1560,x.measureText(nm).width+120);x.strokeStyle='#d29a00';x.lineWidth=5;x.beginPath();x.moveTo(W/2-nw/2,725);x.lineTo(W/2+nw/2,725);x.stroke();
- x.fillStyle='#4a4560';x.font=N(700,38);if(S.profil.kelas)x.fillText(S.profil.kelas,W/2,790);
+ x.fillStyle='#4a4560';x.font=N(700,38);{const ln=[S.profil.kelas,S.profil.sekolah].filter(Boolean).join('  ·  ');if(ln)x.fillText(ln,W/2,790)}
  x.font=N(600,34);x.fillText('telah menyelesaikan keenam tema komik dan mengumpulkan',W/2,860);x.fillText('semua lencana Paspor Nusantara.',W/2,908);
  const bw=270,gap=20,sx=W/2-(6*bw+5*gap)/2;
  for(let i=0;i<6;i++){const cx=sx+i*(bw+gap)+bw/2,cy=1030;x.fillStyle=CD[i];x.beginPath();x.arc(cx,cy,58,0,7);x.fill();x.lineWidth=6;x.strokeStyle='#fff';x.stroke();
@@ -615,7 +617,7 @@ function drawPaspor(){
  $('ppBar').style.width=(got/6*100)+'%';$('ppTxt').textContent=got+' dari 6 lencana terkumpul';
  $('bgGrid').innerHTML=T.map((t,i)=>{const on=hasBadge(t.kode),st=starOf(best(t.kode));return `<div class="bdg${on?' on':''}" style="--c:${C[i]};--cd:${CD[i]};--tk:${TK[i]}"><span class="md">${on?IC[i]:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 9V7A5 5 0 0 0 7 7v2a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2zM9 7a3 3 0 0 1 6 0v2H9z"/></svg>'}</span><b>${BADGE[i]}</b><small>${on?'Tema '+t.kode+' · '+st+' bintang':'Tema '+t.kode+' · terkunci'}</small></div>`}).join('');
  if(got===6){const nm=esc(S.profil.nama||'Sahabat NusaKids'),d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
-  $('certBox').innerHTML=`<div class="cert"><h2>Sertifikat Sahabat Anak Nusantara</h2><p>Diberikan kepada</p><div class="nm">${nm}</div><p>${S.profil.kelas?esc(S.profil.kelas)+' · ':''}telah menyelesaikan keenam tema E-Comic NusaKids Education dan mengumpulkan semua lencana Paspor Nusantara.</p><div class="cs">${CD.map((c,i)=>`<span style="background:${c}">${IC[i]}</span>`).join('')}</div><p><b>${d}</b></p><p style="font-size:13px;color:#76748f">Unduh sertifikat ini dan tunjukkan kepada guru atau orang tuamu.</p></div><button class="btn or" id="certDl" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16 6.3 10.3l1.4-1.4 3.3 3.3zM4 18h16v2H4z"/></svg>Unduh Sertifikat</button>`}
+  $('certBox').innerHTML=`<div class="cert"><h2>Sertifikat Sahabat Anak Nusantara</h2><p>Diberikan kepada</p><div class="nm">${nm}</div><p><b>${[S.profil.kelas,S.profil.sekolah].filter(Boolean).map(esc).join(' · ')}</b></p><p>telah menyelesaikan keenam tema E-Comic NusaKids Education dan mengumpulkan semua lencana Paspor Nusantara.</p><div class="cs">${CD.map((c,i)=>`<span style="background:${c}">${IC[i]}</span>`).join('')}</div><p><b>${d}</b></p><p style="font-size:13px;color:#76748f">Unduh sertifikat ini dan tunjukkan kepada guru atau orang tuamu.</p></div><button class="btn or" id="certDl" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16 6.3 10.3l1.4-1.4 3.3 3.3zM4 18h16v2H4z"/></svg>Unduh Sertifikat</button>${S.profil.sekolah?'':'<p style="margin-top:10px;font-size:14px;color:#a8285e;text-align:center">Nama sekolah belum diisi. <button class="lnk" id="pfLengkap" style="color:#5b34b0;font-weight:800;text-decoration:underline">Lengkapi sekarang</button></p>'}`}
  else $('certBox').innerHTML=`<div class="lock">Kumpulkan keenam lencana untuk membuka <b>Sertifikat Sahabat Anak Nusantara</b> dengan namamu.</div>`;
 }
 function pasCount(){const el=$('pasCount');if(el&&T.length)el.textContent=T.filter(t=>hasBadge(t.kode)).length+'/6'}
@@ -705,13 +707,15 @@ function goKuis(){if(S.kuis[cur.kode]){runKuis();const q=S.kuis[cur.kode];if(q.a
 
 /* quiz */
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let pfEdit=false;
+function editProfil(){askProfil();pfEdit=true;$('pfGo').textContent='Simpan';$('pfSub').textContent='Lengkapi data untuk sertifikatmu.';}
 function askProfil(){
- $('nama').value=S.profil.nama||'';$('kelas').value=S.profil.kelas||'';$('pfErr').textContent='';
+ pfEdit=false;$('pfGo').textContent='Mulai Quiz';$('pfSub').textContent='Isi nama, kelas, dan sekolahmu dulu, ya.';$('nama').value=S.profil.nama||'';$('kelas').value=S.profil.kelas||'';$('sekolah').value=S.profil.sekolah||'';$('pfErr').textContent='';
  $('profil').classList.add('on');setTimeout(()=>$('nama').focus(),50);
 }
 function startKuis(){
  const k=cur.kode;
- S.kuis[k]={i:0,benar:0,nama:S.profil.nama,kelas:S.profil.kelas,ord:cur.soal.map((s,i)=>({s:i,o:shuffle([0,1,2,3])}))};
+ S.kuis[k]={i:0,benar:0,nama:S.profil.nama,kelas:S.profil.kelas,sekolah:S.profil.sekolah||'',ord:cur.soal.map((s,i)=>({s:i,o:shuffle([0,1,2,3])}))};
  save();runKuis();
 }
 function runKuis(){const i=T.indexOf(cur),k=$('kuis');k.style.setProperty('--qc',CD[i]);k.style.setProperty('--qk',TK[i]);k.style.setProperty('--ql',C[i]);$('qImg').src='img/'+MENU[cur.kode]+'.webp';$('qTema').textContent='TEMA '+cur.kode;$('qJudul').textContent=cur.judul;show('kuis');drawQ()}
@@ -741,7 +745,7 @@ function nextQ(){
 function done(){
  const q=S.kuis[cur.kode],skor=q.benar*10,hadB=hasBadge(cur.kode),prevBest=best(cur.kode);
  const d=new Date(),tgl=d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
- S.hasil.push({k:cur.kode,nama:q.nama,kelas:q.kelas,benar:q.benar,skor,tgl});
+ S.hasil.push({k:cur.kode,nama:q.nama,kelas:q.kelas,sekolah:q.sekolah||S.profil.sekolah||'',benar:q.benar,skor,tgl});
  delete S.kuis[cur.kode];save();
  $('hsH').textContent=skor===100?'Sempurna!':skor>=80?'Hebat!':skor>=60?'Bagus!':'Tetap semangat ya!';
  $('hsSkor').textContent=skor;
@@ -765,6 +769,7 @@ document.addEventListener('click',e=>{
  else if(b.hasAttribute('data-back'))go('daftar-tema');
  else if(b.classList.contains('opt')&&!b.disabled)answer(b);
  else if(b.id==='certDl')dlCert(b);
+ else if(b.id==='pfLengkap')editProfil();
  else if(b.id==='cvTutup')$('certView').classList.remove('on');
 });
 $('mulaiBtn').onclick=()=>go('beranda');
@@ -785,7 +790,8 @@ $('pfForm').addEventListener('submit',e=>{
  e.preventDefault();
  const n=$('nama').value.trim(),k=$('kelas').value;
  if(!n||!k){$('pfErr').textContent='Nama dan kelas wajib diisi.';return}
- S.profil={nama:n,kelas:k};$('profil').classList.remove('on');startKuis();
+ const sk=$('sekolah').value.trim();if(!sk){$('pfErr').textContent='Nama sekolah wajib diisi.';return}
+ S.profil={nama:n,kelas:k,sekolah:sk};$('profil').classList.remove('on');if(pfEdit){save();drawPaspor();return}startKuis();
 });
 $('tutupKuis').onclick=()=>{stopSpeak();save();openTema(cur.kode)};
 $('lanjut').onclick=()=>{stopSpeak();nextQ()};
