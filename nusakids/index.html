@@ -600,7 +600,7 @@ async function certPNG(){
   x.fillStyle=TK[i];x.font=F(600,27);x.fillText(BADGE[i],cx,1126);const st=starOf(best(T[i].kode));x.fillStyle='#e9a400';x.font=N(800,30);x.fillText('★'.repeat(st)+'☆'.repeat(3-st),cx,1168)}
  const d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
  x.fillStyle='#4a4560';x.font=N(700,32);x.fillText(d,W/2,1262);
- x.fillStyle='#8f8aa6';x.font=N(600,24);x.fillText('rudihartono.net/nusakids',W/2,1306);
+ x.fillStyle='#6f6a8a';x.font=N(700,26);x.fillText('Dikembangkan oleh Dr. (Cand.) Rudi Hartono, M.Pd.',W/2,1306);
  return new Promise(ok=>cv.toBlob(ok,'image/png'));
 }
 async function dlCert(btn){btn.disabled=true;const old=btn.innerHTML;btn.textContent='Menyiapkan sertifikat…';
