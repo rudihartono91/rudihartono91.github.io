@@ -578,6 +578,10 @@ const starsHTML=n=>[1,2,3].map(i=>STAR.replace('F',i<=n?'#ffc93c':'#e3e0ef').rep
 function best(k){let b=-1;S.hasil.forEach(r=>{if(r.k===k&&r.skor>b)b=r.skor});return b}
 const starOf=sk=>sk<0?0:sk>=90?3:sk>=70?2:1;
 const hasBadge=k=>!!(S.prog[k]?.done&&best(k)>=0);
+const BLN={jan:0,feb:1,mar:2,apr:3,mei:4,jun:5,jul:6,agu:7,agt:7,sep:8,okt:9,nov:10,des:11};
+function tsOf(r){if(r.ts)return r.ts;const m=String(r.tgl||'').toLowerCase().match(/(\d{1,2})\s+([a-z]{3})\w*\.?\s+(\d{4})/);if(m&&m[2] in BLN)return new Date(+m[3],BLN[m[2]],+m[1]).getTime();return 0}
+function certDate(){let t=0;for(const th of T){let first=Infinity;S.hasil.forEach(r=>{if(r.k===th.kode){const v=tsOf(r);if(v&&v<first)first=v}});if(first!==Infinity&&first>t)t=first}
+ return new Date(t||Date.now()).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})}
 function loadImg(src){return new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=src})}
 async function certPNG(){
  const W=2000,H=1414,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
@@ -644,7 +648,7 @@ async function certPNG(){
  x.beginPath();x.moveTo(rx2-190,fy-38);x.lineTo(rx2+190,fy-38);x.stroke();
  x.fillStyle='#4a4560';x.font=N(800,27);x.fillText('Dr. (Cand.) Rudi Hartono, M.Pd.',rx2,fy);
  x.fillStyle='#8f8aa6';x.font=N(700,20);x.fillText('E-Comic NusaKids Education',rx2,fy+28);
- x.fillStyle='#4a4560';x.font=N(800,24);x.fillText(new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),W/2,fy+30);
+ x.fillStyle='#4a4560';x.font=N(800,24);x.fillText(certDate(),W/2,fy+30);
  /* seal */
  const sx0=W/2,sy0=fy-66,sr=70;x.save();x.translate(sx0,sy0);x.fillStyle=goldG(-sr,-sr,sr,sr);x.beginPath();for(let k=0;k<48;k++){const a=k*Math.PI/24,r=k%2?sr:sr-9;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.closePath();x.fill();x.fillStyle=IND;x.beginPath();x.arc(0,0,sr-20,0,7);x.fill();x.strokeStyle=GOLD2;x.lineWidth=2;x.beginPath();x.arc(0,0,sr-27,0,7);x.stroke();
  x.fillStyle=GOLD2;x.font=F(700,34);x.fillText('6/6',0,9);x.font=F(600,12);x.fillText('LENCANA',0,28);x.font=N(800,16);x.fillText('★ ★ ★',0,-20);x.restore();
@@ -661,7 +665,7 @@ function drawPaspor(){
  const got=T.filter(t=>hasBadge(t.kode)).length;
  $('ppBar').style.width=(got/6*100)+'%';$('ppTxt').textContent=got+' dari 6 lencana terkumpul';
  $('bgGrid').innerHTML=T.map((t,i)=>{const on=hasBadge(t.kode),st=starOf(best(t.kode));return `<div class="bdg${on?' on':''}" style="--c:${C[i]};--cd:${CD[i]};--tk:${TK[i]}"><span class="md">${on?IC[i]:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 9V7A5 5 0 0 0 7 7v2a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2zM9 7a3 3 0 0 1 6 0v2H9z"/></svg>'}</span><b>${BADGE[i]}</b><small>${on?'Tema '+t.kode+' · '+st+' bintang':'Tema '+t.kode+' · terkunci'}</small></div>`}).join('');
- if(got===6){const nm=esc(S.profil.nama||'Sahabat NusaKids'),d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+ if(got===6){const nm=esc(S.profil.nama||'Sahabat NusaKids'),d=certDate();
   $('certBox').innerHTML=`<div class="cert"><h2>Sertifikat Sahabat Anak Nusantara</h2><p>Diberikan kepada</p><div class="nm">${nm}</div><p><b>${[S.profil.kelas,S.profil.sekolah].filter(Boolean).map(esc).join(' · ')}</b></p><p>telah menyelesaikan keenam tema E-Comic NusaKids Education dan mengumpulkan semua lencana Paspor Nusantara.</p><div class="cs">${CD.map((c,i)=>`<span style="background:${c}">${IC[i]}</span>`).join('')}</div><p><b>${d}</b></p><p style="font-size:13px;color:#76748f">Unduh sertifikat ini dan tunjukkan kepada guru atau orang tuamu.</p></div><button class="btn or" id="certDl" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16 6.3 10.3l1.4-1.4 3.3 3.3zM4 18h16v2H4z"/></svg>Unduh Sertifikat</button>${S.profil.sekolah?'':'<p style="margin-top:10px;font-size:14px;color:#a8285e;text-align:center">Nama sekolah belum diisi. <button class="lnk" id="pfLengkap" style="color:#5b34b0;font-weight:800;text-decoration:underline">Lengkapi sekarang</button></p>'}`}
  else $('certBox').innerHTML=`<div class="lock">Kumpulkan keenam lencana untuk membuka <b>Sertifikat Sahabat Anak Nusantara</b> dengan namamu.</div>`;
 }
@@ -790,7 +794,7 @@ function nextQ(){
 function done(){
  const q=S.kuis[cur.kode],skor=q.benar*10,hadB=hasBadge(cur.kode),prevBest=best(cur.kode);
  const d=new Date(),tgl=d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
- S.hasil.push({k:cur.kode,nama:q.nama,kelas:q.kelas,sekolah:q.sekolah||S.profil.sekolah||'',benar:q.benar,skor,tgl});
+ S.hasil.push({ts:d.getTime(),k:cur.kode,nama:q.nama,kelas:q.kelas,sekolah:q.sekolah||S.profil.sekolah||'',benar:q.benar,skor,tgl});
  delete S.kuis[cur.kode];save();
  $('hsH').textContent=skor===100?'Sempurna!':skor>=80?'Hebat!':skor>=60?'Bagus!':'Tetap semangat ya!';
  $('hsSkor').textContent=skor;
