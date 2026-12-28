@@ -35,11 +35,11 @@ h1,h2,h3{font-family:Baloo,Nunito,sans-serif;line-height:1.1;margin:0}
 <style>
 #mulai{position:relative;background:
  radial-gradient(circle at 1.5px 1.5px,rgb(255 255 255/.18) 1.5px,transparent 0) 0 0/22px 22px,
- radial-gradient(500px 360px at 50% 18%,#fff3c4 0,transparent 65%),
- linear-gradient(180deg,#ffb347 0%,#ff7e6b 38%,#a35ce6 72%,#5b3fd1 100%)}
+ radial-gradient(420px 300px at 50% 16%,rgb(255 236 170/.55) 0,transparent 65%),
+ linear-gradient(180deg,#ff9f2e 0%,#ff6f61 38%,#a35ce6 72%,#5b3fd1 100%)}
 #mulai.on{display:flex;flex-direction:column;justify-content:space-between}
 #mulai .sky{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-#mulai .cl{position:absolute;height:38px;border-radius:30px;background:rgb(255 255 255/.75);filter:blur(.5px);animation:cl 28s linear infinite}
+#mulai .cl{position:absolute;height:38px;border-radius:30px;background:rgb(255 255 255/.45);filter:blur(.5px);animation:cl 28s linear infinite}
 #mulai .cl::before,#mulai .cl::after{content:"";position:absolute;background:inherit;border-radius:50%}
 #mulai .cl::before{width:46px;height:46px;left:18px;top:-22px}#mulai .cl::after{width:34px;height:34px;left:52px;top:-14px}
 #mulai .c1{width:120px;top:9%;left:-20%}#mulai .c2{width:90px;top:22%;left:-30%;animation-duration:36s;animation-delay:-14s;opacity:.7}#mulai .c3{width:140px;top:4%;left:-40%;animation-duration:44s;animation-delay:-30s;opacity:.55}
@@ -48,13 +48,13 @@ h1,h2,h3{font-family:Baloo,Nunito,sans-serif;line-height:1.1;margin:0}
 #mulai .s1{top:6%;left:12%}#mulai .s2{top:14%;right:10%;animation-delay:.6s;font-size:26px}#mulai .s3{top:31%;left:8%;animation-delay:1.2s;font-size:14px}#mulai .s4{top:28%;right:16%;animation-delay:1.8s;font-size:16px}
 @keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
 #mulai .top{position:relative;text-align:center;padding:26px 20px 0}
-#mulai .chip{display:inline-block;padding:6px 14px;border-radius:20px;background:rgb(255 255 255/.25);border:1.5px solid rgb(255 255 255/.55);color:#fff;font:600 13px Fredoka,Baloo,sans-serif;letter-spacing:.03em;backdrop-filter:blur(4px)}
+#mulai .chip{display:inline-block;padding:7px 16px;border-radius:20px;background:#2b2140;border:2px solid #fff;color:#fff;font:600 14px Fredoka,Baloo,sans-serif;letter-spacing:.03em;box-shadow:0 4px 0 rgb(43 33 64/.3)}
 #mulai .lg{position:relative;width:150px;height:150px;margin:16px auto 6px}
 #mulai .lg img{position:relative;width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 6px #fff,0 14px 30px -8px rgb(60 20 90/.6);animation:fl 4s ease-in-out infinite}
 #mulai .ring{position:absolute;inset:-16px;border-radius:50%;border:3px dashed rgb(255 255 255/.8);animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 #mulai h1{display:flex;flex-direction:column;align-items:center;line-height:1;margin-top:10px}
-#mulai .t1{font:600 22px Fredoka,Baloo,sans-serif;color:#fff;letter-spacing:.12em;text-shadow:0 2px 0 rgb(0 0 0/.18)}
+#mulai .t1{font:700 26px Fredoka,Baloo,sans-serif;color:#ffd84a;letter-spacing:.1em;-webkit-text-stroke:1.5px #2b2140;paint-order:stroke fill;text-shadow:2px 3px 0 #2b2140}
 #mulai .t2{font:700 54px/1 Fredoka,Baloo,sans-serif;color:#fff;-webkit-text-stroke:2px #2b2140;paint-order:stroke fill;text-shadow:3px 4px 0 #2b2140,6px 8px 0 rgb(43 33 64/.25);margin:4px 0 8px;letter-spacing:.01em}
 #mulai .t3{font:600 16px Fredoka,Baloo,sans-serif;color:#5b34b0;background:#fff;padding:5px 16px;border-radius:20px;letter-spacing:.18em;box-shadow:0 4px 0 #2b2140}
 #mulai .cast{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:14px 12px 30px;max-width:520px;margin:0 auto;width:100%}
@@ -76,7 +76,7 @@ h1,h2,h3{font-family:Baloo,Nunito,sans-serif;line-height:1.1;margin:0}
 #mulai .lnk2{display:block;margin:12px auto 2px;font-weight:800;font-size:14px;color:#5b34b0;text-decoration:underline;text-underline-offset:3px;min-height:36px}
 :root[data-theme=dark] #mulai .stats b{filter:brightness(1.6)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #mulai .stats b{filter:brightness(1.6)}}
 @media (prefers-reduced-motion:reduce){#mulai *{animation:none!important}}
-@media (max-height:740px){#mulai .top{padding-top:16px}#mulai .lg{margin:12px auto 2px}#mulai .lg,#mulai .lg img{width:104px;height:104px}#mulai .ring{inset:-12px}#mulai .t1{font-size:18px}#mulai .t2{font-size:42px}#mulai .cast{padding-top:10px}}
+@media (max-height:740px){#mulai .top{padding-top:16px}#mulai .lg{margin:12px auto 2px}#mulai .lg,#mulai .lg img{width:104px;height:104px}#mulai .ring{inset:-12px}#mulai .t1{font-size:21px}#mulai .t2{font-size:42px}#mulai .cast{padding-top:10px}}
 </style>
 <section id="mulai" class="scr on" aria-label="Menu utama">
  <div class="sky" aria-hidden="true"><i class="cl c1"></i><i class="cl c2"></i><i class="cl c3"></i><i class="sp s1">✦</i><i class="sp s2">✦</i><i class="sp s3">✦</i><i class="sp s4">✦</i></div>
