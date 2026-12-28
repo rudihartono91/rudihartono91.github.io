@@ -1,0 +1,914 @@
+[
+{
+"kode": "A",
+"judul": "Beriman, Bertakwa, dan Berakhlak Mulia",
+"dimensi": "Beriman, Bertakwa kepada Tuhan Yang Maha Esa, dan Berakhlak Mulia",
+"cover": "k03",
+"pages": [
+"k04",
+"k05",
+"k06",
+"k07",
+"k08",
+"k09",
+"k10",
+"k11",
+"k12",
+"k13"
+],
+"soal": [
+{
+"q": "Di mana lima anak berkumpul pada awal cerita Tema A?",
+"o": [
+"Di halaman sekolah",
+"Di taman kota yang ramai",
+"Di balai desa",
+"Di ruang pameran budaya"
+],
+"a": 1,
+"ind": "Menemukan latar cerita",
+"hlm": "4",
+"fb": "Kotak narasi di awal cerita menyebutkan bahwa lima anak dari berbagai suku berkumpul di sebuah taman kota yang ramai."
+},
+{
+"q": "Menurut tokoh dari Aceh, salah satu cara beriman adalah ...",
+"o": [
+"menjalankan shalat lima waktu setiap hari",
+"membuat canang sari untuk berdoa",
+"berburu ke hutan bersama keluarga",
+"mengadakan upacara adat"
+],
+"a": 0,
+"ind": "Menemukan informasi tersurat",
+"hlm": "5",
+"fb": "Tokoh dari Aceh mengatakan bahwa salah satu cara mereka beriman adalah menjalankan shalat lima waktu setiap hari."
+},
+{
+"q": "Anak-anak dalam komik mengatakan bahwa bertakwa bukan hanya soal ibadah, tetapi juga tentang ...",
+"o": [
+"memiliki banyak teman",
+"memenangkan perlombaan",
+"cara kita berperilaku, seperti jujur, sabar, dan saling membantu",
+"memakai pakaian adat setiap hari"
+],
+"a": 2,
+"ind": "Memahami makna bertakwa",
+"hlm": "6",
+"fb": "Dalam cerita disebutkan bahwa bertakwa juga berarti berperilaku baik, yaitu jujur, sabar, dan saling membantu."
+},
+{
+"q": "Bagaimana cara tokoh dari Sunda menjaga akhlak dalam berbicara?",
+"o": [
+"Berbicara dengan suara keras agar didengar",
+"Berbicara lembut dan menghindari perkataan yang kasar",
+"Hanya berbicara dengan teman dekat",
+"Tidak mau berbicara dengan orang lain"
+],
+"a": 1,
+"ind": "Menemukan informasi tersurat",
+"hlm": "7",
+"fb": "Tokoh dari Sunda mengatakan bahwa kita harus berbicara dengan lembut dan menghindari perkataan yang kasar."
+},
+{
+"q": "Tokoh dari Betawi diajarkan oleh orang tuanya untuk ...",
+"o": [
+"bermain sepanjang hari",
+"menunggu bantuan dari orang lain",
+"mengerjakan semua hal sendirian",
+"menghormati yang lebih tua dan membantu yang lebih muda"
+],
+"a": 3,
+"ind": "Menemukan contoh akhlak mulia",
+"hlm": "7",
+"fb": "Tokoh dari Betawi mengatakan bahwa ia diajarkan orang tuanya untuk menghormati yang lebih tua dan membantu yang lebih muda."
+},
+{
+"q": "Kisah dari Aceh yang diceritakan dalam komik adalah tentang seorang petani yang ...",
+"o": [
+"menyelamatkan hewan-hewan yang terluka",
+"sabar mengajari murid-muridnya",
+"bersyukur atas hasil panennya dan berbagi dengan orang yang lebih miskin",
+"menjaga keharmonisan antara masyarakat dan alam"
+],
+"a": 2,
+"ind": "Memahami isi kisah teladan",
+"hlm": "8",
+"fb": "Tokoh dari Aceh menceritakan seorang petani yang selalu bersyukur atas hasil panennya dan berbagi dengan orang yang lebih miskin."
+},
+{
+"q": "Kegiatan apa yang dilakukan anak-anak sebagai wujud rasa syukur dan kepedulian?",
+"o": [
+"Mengadakan acara berbagi makanan untuk orang-orang yang membutuhkan",
+"Mengadakan lomba kebersihan antarkelas",
+"Membuat pameran budaya",
+"Membersihkan taman bermain desa"
+],
+"a": 0,
+"ind": "Menemukan peristiwa penting",
+"hlm": "10",
+"fb": "Anak-anak mengorganisasi acara berbagi makanan untuk orang-orang yang membutuhkan sebagai bentuk rasa syukur."
+},
+{
+"q": "Tokoh dari Papua menjaga alam dengan tidak merusaknya. Mengapa ia melakukan hal itu?",
+"o": [
+"Karena takut dimarahi orang tua",
+"Karena menjaga alam adalah bagian dari tanggung jawab kepada Tuhan",
+"Karena ingin mendapat hadiah",
+"Karena disuruh oleh guru"
+],
+"a": 1,
+"ind": "Memahami alasan tindakan tokoh",
+"hlm": "9",
+"fb": "Tokoh dari Papua mengatakan bahwa menjaga alam adalah bagian dari tanggung jawab mereka kepada Tuhan."
+},
+{
+"q": "Apa pesan (amanat) utama Tema A?",
+"o": [
+"Setiap daerah harus memiliki agama yang sama",
+"Berbuat baik hanya kepada teman dekat",
+"Ibadah lebih penting daripada perilaku",
+"Dengan iman, takwa, dan akhlak mulia, kita bisa hidup berdampingan dengan damai meskipun berbeda"
+],
+"a": 3,
+"ind": "Menyimpulkan amanat cerita",
+"hlm": "13",
+"fb": "Di akhir cerita, tokoh menyampaikan bahwa iman, takwa, dan akhlak mulia membuat kita bisa hidup berdampingan dengan damai meskipun berasal dari latar belakang yang berbeda."
+},
+{
+"q": "Kamu melihat teman yang berbeda agama kesulitan membawa banyak buku. Sikap yang sesuai dengan isi komik adalah ...",
+"o": [
+"membiarkannya karena ia bukan teman dekatmu",
+"membantunya, karena berbuat baik tidak memandang siapa orangnya",
+"menunggu sampai guru datang membantunya",
+"menertawakannya bersama teman lain"
+],
+"a": 1,
+"ind": "Menerapkan nilai dalam situasi nyata",
+"hlm": "7",
+"fb": "Komik mengajarkan bahwa berakhlak mulia berarti berlaku baik kepada orang lain tanpa memandang siapa mereka."
+}
+],
+"tujuan": "Siswa dapat menemukan informasi penting dari cerita, memahami contoh sikap beriman, bertakwa, dan berakhlak mulia dari berbagai budaya, serta menerapkannya dalam kehidupan sehari-hari."
+},
+{
+"kode": "B",
+"judul": "Bersatu dalam Gotong Royong",
+"dimensi": "Bergotong Royong",
+"cover": "k14",
+"pages": [
+"k15",
+"k16",
+"k17",
+"k18",
+"k19",
+"k20",
+"k21",
+"k22"
+],
+"soal": [
+{
+"q": "Siapa yang mengajak anak-anak untuk membersihkan taman bermain desa?",
+"o": [
+"Kepala sekolah",
+"Pak Kepala Desa",
+"Orang tua Hasan",
+"Guru kelas"
+],
+"a": 1,
+"ind": "Menemukan tokoh cerita",
+"hlm": "15",
+"fb": "Pak Kepala Desa mengajak anak-anak membersihkan taman bermain desa agar menjadi tempat bermain baru."
+},
+{
+"q": "Di mana kelima anak berkumpul setelah mendengar pengumuman?",
+"o": [
+"Di taman kota",
+"Di halaman sekolah",
+"Di balai desa",
+"Di lapangan sepak bola"
+],
+"a": 2,
+"ind": "Menemukan latar cerita",
+"hlm": "15",
+"fb": "Kotak narasi menyebutkan bahwa lima anak berkumpul di balai desa setelah mendengar pengumuman."
+},
+{
+"q": "Di Aceh, gotong royong disebut ...",
+"o": [
+"rukun",
+"ngayah",
+"hajatan",
+"meuseuraya"
+],
+"a": 3,
+"ind": "Mengenal kosakata budaya",
+"hlm": "19",
+"fb": "Hasan menjelaskan bahwa di Aceh gotong royong disebut meuseuraya, yaitu semua orang ikut membantu."
+},
+{
+"q": "Tradisi ngayah di Bali berarti ...",
+"o": [
+"membantu tanpa mengharapkan imbalan",
+"bekerja bersama saat ada hajatan",
+"membangun rumah bersama-sama",
+"menari bersama untuk merayakan panen"
+],
+"a": 0,
+"ind": "Memahami makna kosakata budaya",
+"hlm": "19",
+"fb": "Komang menjelaskan bahwa ngayah adalah tradisi di Bali, yaitu membantu tanpa mengharapkan imbalan."
+},
+{
+"q": "Apa tugas Asep saat bergotong royong di taman?",
+"o": [
+"Menyapu daun-daun kering",
+"Membersihkan perosotan",
+"Membawa cangkul untuk meratakan tanah",
+"Mengangkat batu-batu besar"
+],
+"a": 2,
+"ind": "Menemukan informasi tersurat",
+"hlm": "17",
+"fb": "Asep berkata, \"Aku bawa cangkul untuk meratakan tanah.\""
+},
+{
+"q": "Siapa yang bertugas mengangkat batu-batu besar?",
+"o": [
+"Hasan",
+"Yohan",
+"Fatimah",
+"Komang"
+],
+"a": 1,
+"ind": "Menemukan informasi tersurat",
+"hlm": "17",
+"fb": "Yohan berkata, \"Aku kuat angkat batu-batu besar. Ini tugas saya!\""
+},
+{
+"q": "Fatimah berkata, \"Wah, kalau kita kerja bareng begini, cepat selesai!\" Kalimat itu menunjukkan manfaat gotong royong, yaitu ...",
+"o": [
+"pekerjaan menjadi lebih berat",
+"setiap orang bekerja sendiri-sendiri",
+"pekerjaan menjadi lebih lama",
+"pekerjaan menjadi lebih cepat selesai"
+],
+"a": 3,
+"ind": "Memahami manfaat gotong royong",
+"hlm": "18",
+"fb": "Ucapan Fatimah menunjukkan bahwa bekerja bersama membuat pekerjaan cepat selesai."
+},
+{
+"q": "Apa yang dilakukan anak-anak setelah taman selesai dibersihkan?",
+"o": [
+"Bermain bersama di taman yang telah mereka bersihkan",
+"Pulang ke rumah masing-masing",
+"Membersihkan sekolah",
+"Membuat pameran budaya"
+],
+"a": 0,
+"ind": "Memahami urutan peristiwa",
+"hlm": "21",
+"fb": "Kotak narasi menyebutkan bahwa anak-anak bermain bersama di taman yang telah mereka bersihkan."
+},
+{
+"q": "Asep berkata, \"Aku jadi tahu kalau kita punya cara masing-masing untuk menyelesaikan pekerjaan.\" Maksud kalimat tersebut adalah ...",
+"o": [
+"setiap orang harus bekerja dengan cara yang sama",
+"pekerjaan hanya bisa dilakukan oleh satu orang",
+"setiap orang punya kemampuan berbeda yang saling melengkapi",
+"pekerjaan tidak perlu dibagi-bagi"
+],
+"a": 2,
+"ind": "Menafsirkan makna dialog",
+"hlm": "18",
+"fb": "Dalam cerita, setiap anak mengerjakan tugas yang berbeda sesuai kemampuannya, dan semua tugas itu saling melengkapi."
+},
+{
+"q": "Apa pesan (amanat) utama Tema B?",
+"o": [
+"Pekerjaan lebih baik dikerjakan sendirian",
+"Gotong royong mempererat persatuan, dan bersama-sama kita bisa mencapai hal besar",
+"Hanya orang dewasa yang perlu bergotong royong",
+"Taman bermain hanya untuk anak-anak desa"
+],
+"a": 1,
+"ind": "Menyimpulkan amanat cerita",
+"hlm": "22",
+"fb": "Halaman penutup Tema B menyampaikan bahwa gotong royong mempererat persatuan dan bersama-sama kita bisa mencapai hal besar."
+}
+],
+"tujuan": "Siswa dapat menemukan tokoh, latar, dan peristiwa dalam cerita, memahami istilah gotong royong dari berbagai daerah, serta menjelaskan manfaat gotong royong."
+},
+{
+"kode": "C",
+"judul": "Berpikir Kritis, Kunci Sukses Bersama",
+"dimensi": "Bernalar Kritis",
+"cover": "k23",
+"pages": [
+"k24",
+"k25",
+"k26",
+"k27",
+"k28",
+"k29",
+"k30",
+"k31",
+"k32",
+"k33",
+"k34",
+"k35",
+"k36",
+"k37"
+],
+"soal": [
+{
+"q": "Masalah apa yang dibahas anak-anak di sekolah mereka?",
+"o": [
+"Banjir di sekitar sekolah",
+"Banyaknya sampah yang menumpuk di sekitar sekolah",
+"Kurangnya buku di perpustakaan",
+"Jalan menuju sekolah yang rusak"
+],
+"a": 1,
+"ind": "Menemukan masalah dalam cerita",
+"hlm": "28",
+"fb": "Kotak narasi menyebutkan bahwa anak-anak membahas banyaknya sampah yang menumpuk di sekitar sekolah."
+},
+{
+"q": "Menurut Siti, berpikir kritis artinya ...",
+"o": [
+"langsung percaya pada setiap informasi",
+"mengikuti pendapat teman yang paling banyak",
+"tidak langsung percaya, mencari tahu lebih dalam, dan bertanya kenapa dan bagaimana",
+"diam saja ketika ada masalah"
+],
+"a": 2,
+"ind": "Memahami konsep berpikir kritis",
+"hlm": "25",
+"fb": "Siti menjelaskan bahwa berpikir kritis artinya tidak langsung percaya begitu saja, tetapi mencari tahu lebih dalam dan bertanya kenapa dan bagaimana."
+},
+{
+"q": "Jika ada berita tentang cuaca buruk, apa yang sebaiknya dilakukan menurut komik?",
+"o": [
+"Mengecek kebenarannya di aplikasi atau situs yang terpercaya",
+"Langsung panik dan menyebarkan berita itu",
+"Mengabaikan berita itu",
+"Ikut-ikutan khawatir seperti orang lain"
+],
+"a": 0,
+"ind": "Menerapkan sikap kritis terhadap informasi",
+"hlm": "27",
+"fb": "Tokoh dari Bali menjelaskan bahwa kita bisa mengecek cuaca di aplikasi atau situs yang terpercaya, sehingga tidak panik karena berita yang belum tentu benar."
+},
+{
+"q": "Apa langkah pertama yang dilakukan anak-anak untuk mengatasi masalah sampah?",
+"o": [
+"Membuat poster",
+"Mengadakan lomba kebersihan",
+"Meminta bantuan orang tua",
+"Menemukan penyebab utama masalah"
+],
+"a": 3,
+"ind": "Memahami urutan langkah pemecahan masalah",
+"hlm": "29",
+"fb": "Langkah pertama adalah menemukan penyebab utama: apakah karena kurangnya tempat sampah atau kurangnya kesadaran."
+},
+{
+"q": "Berikut ini adalah ide yang diusulkan anak-anak untuk mengatasi masalah sampah, KECUALI ...",
+"o": [
+"menambah tempat sampah di beberapa titik",
+"membuat poster tentang pentingnya kebersihan",
+"mengadakan lomba kebersihan antarkelas",
+"menutup kantin sekolah"
+],
+"a": 3,
+"ind": "Menemukan informasi tersurat",
+"hlm": "30",
+"fb": "Anak-anak mengusulkan penambahan tempat sampah, poster, kampanye kebersihan, dan lomba kebersihan antarkelas. Menutup kantin tidak pernah diusulkan."
+},
+{
+"q": "Kepada siapa anak-anak mempresentasikan ide mereka?",
+"o": [
+"Kepala desa dan warga",
+"Kepala sekolah dan teman-teman kelas",
+"Orang tua murid",
+"Pengunjung pameran"
+],
+"a": 1,
+"ind": "Menemukan tokoh dan peristiwa",
+"hlm": "31",
+"fb": "Kotak narasi menyebutkan bahwa anak-anak mempresentasikan ide mereka di depan kepala sekolah dan teman-teman kelas."
+},
+{
+"q": "Apa hasil evaluasi program kebersihan beberapa minggu kemudian?",
+"o": [
+"Sekolah menjadi lebih kotor",
+"Program kebersihan dihentikan",
+"Sekolah lebih bersih, tetapi masih ada yang lupa membuang sampah pada tempatnya",
+"Semua siswa sudah membuang sampah pada tempatnya"
+],
+"a": 2,
+"ind": "Memahami hasil evaluasi",
+"hlm": "32",
+"fb": "Hasil evaluasi menunjukkan sekolah jadi lebih bersih, tetapi masih ada beberapa siswa yang lupa membuang sampah pada tempatnya."
+},
+{
+"q": "Ide apa yang diusulkan untuk mengatasi kurangnya partisipasi teman-teman?",
+"o": [
+"Memberi reward untuk kelas terbersih dan membuat pengingat rutin di papan pengumuman",
+"Menghukum siswa yang membuang sampah sembarangan",
+"Membersihkan sekolah sendirian",
+"Membiarkan saja karena sudah cukup bersih"
+],
+"a": 0,
+"ind": "Menemukan solusi dalam cerita",
+"hlm": "33",
+"fb": "Tokoh mengusulkan reward untuk kelas yang paling bersih dan pengingat rutin melalui papan pengumuman."
+},
+{
+"q": "Setelah berhasil di sekolah, anak-anak memperluas proyek kebersihan ke ...",
+"o": [
+"sekolah lain di kota",
+"desa sekitar, dengan memikirkan cara mengurangi sampah plastik",
+"taman kota",
+"pasar tradisional"
+],
+"a": 1,
+"ind": "Memahami perkembangan cerita",
+"hlm": "37",
+"fb": "Anak-anak memperluas proyek ke desa sekitar dan mulai berpikir kritis tentang cara mengurangi sampah plastik."
+},
+{
+"q": "Urutan langkah anak-anak dalam menyelesaikan masalah sampah yang benar adalah ...",
+"o": [
+"melaksanakan – menemukan penyebab – mengevaluasi – menyusun solusi",
+"menyusun solusi – mengevaluasi – melaksanakan – menemukan penyebab",
+"menemukan penyebab – menyusun solusi – melaksanakan – mengevaluasi",
+"mengevaluasi – melaksanakan – menyusun solusi – menemukan penyebab"
+],
+"a": 2,
+"ind": "Mengurutkan peristiwa",
+"hlm": "28–34",
+"fb": "Anak-anak menemukan penyebab, membuat daftar solusi, mempresentasikan dan melaksanakannya, lalu mengevaluasi hasilnya."
+}
+],
+"tujuan": "Siswa dapat memahami arti berpikir kritis, mengurutkan langkah penyelesaian masalah dalam cerita, dan mengusulkan solusi untuk masalah di sekitarnya."
+},
+{
+"kode": "D",
+"judul": "Mandiri, Kekuatan dalam Diri",
+"dimensi": "Mandiri",
+"cover": "k38",
+"pages": [
+"k39",
+"k40",
+"k41",
+"k42",
+"k43",
+"k44",
+"k45",
+"k46",
+"k47",
+"k48",
+"k49",
+"k50"
+],
+"soal": [
+{
+"q": "Di mana lima anak berkumpul untuk membahas tentang mandiri?",
+"o": [
+"Di taman yang hijau dengan latar belakang kota",
+"Di ruang kelas",
+"Di balai desa",
+"Di ruang pameran"
+],
+"a": 0,
+"ind": "Menemukan latar cerita",
+"hlm": "39",
+"fb": "Kotak narasi menyebutkan bahwa lima anak berkumpul di sebuah taman yang hijau dengan latar belakang kota yang asri."
+},
+{
+"q": "Menurut tokoh dalam komik, mandiri itu bukan hanya bisa melakukan segala sesuatu sendiri, tetapi juga ...",
+"o": [
+"tidak pernah meminta bantuan",
+"tahu kapan kita perlu meminta bantuan",
+"menyuruh orang lain mengerjakan tugas kita",
+"selalu bekerja sendirian"
+],
+"a": 1,
+"ind": "Memahami konsep mandiri",
+"hlm": "40",
+"fb": "Tokoh dari Sunda menjelaskan bahwa mandiri juga berarti tahu kapan kita perlu meminta bantuan."
+},
+{
+"q": "Tokoh dari Bali belajar membuat canang sari. Apa yang ia pelajari dari kegiatan tersebut?",
+"o": [
+"Cara memasak",
+"Cara berburu",
+"Tanggung jawab",
+"Cara bermain musik"
+],
+"a": 2,
+"ind": "Memahami makna kegiatan tokoh",
+"hlm": "41",
+"fb": "Tokoh dari Bali mengatakan bahwa membuat canang sari (sesajen untuk berdoa) mengajarkannya tentang tanggung jawab."
+},
+{
+"q": "Tokoh dari Betawi suka mengerjakan PR sendiri. Apa yang ia lakukan jika ada soal yang sulit?",
+"o": [
+"Meninggalkan soal itu",
+"Menyontek pekerjaan teman",
+"Meminta orang tua mengerjakannya",
+"Bertanya kepada teman atau guru"
+],
+"a": 3,
+"ind": "Menemukan informasi tersurat",
+"hlm": "42",
+"fb": "Tokoh dari Betawi berkata, \"Aku suka mengerjakan PR sendiri, tapi kalau ada yang sulit, aku tanya ke teman atau guru.\""
+},
+{
+"q": "Tokoh dari Aceh pernah gagal dalam ujian. Apa yang ia lakukan setelah itu?",
+"o": [
+"Belajar untuk tidak menyerah dan mencari cara yang lebih baik di ujian berikutnya",
+"Berhenti belajar",
+"Menyalahkan guru",
+"Tidak mau mengikuti ujian lagi"
+],
+"a": 0,
+"ind": "Memahami sikap tokoh menghadapi kegagalan",
+"hlm": "43",
+"fb": "Tokoh dari Aceh belajar untuk tidak menyerah dan mencari cara yang lebih baik di ujian berikutnya."
+},
+{
+"q": "Tokoh dari Sunda sering mengalami pemadaman listrik di rumah. Apa yang ia pelajari dari pengalaman itu?",
+"o": [
+"Selalu meminta bantuan tetangga",
+"Hidup mandiri tanpa terlalu bergantung pada listrik",
+"Pindah ke rumah lain",
+"Tidak melakukan apa-apa saat listrik padam"
+],
+"a": 1,
+"ind": "Menemukan informasi tersurat",
+"hlm": "44",
+"fb": "Tokoh dari Sunda mengatakan bahwa ia belajar untuk bisa hidup mandiri tanpa terlalu bergantung pada listrik."
+},
+{
+"q": "Karya apa yang dibuat oleh tokoh dari Betawi?",
+"o": [
+"Puisi tentang tanah kelahiran",
+"Alat musik tradisional",
+"Cerita pendek tentang kehidupan di Jakarta",
+"Lukisan dari bahan alam"
+],
+"a": 2,
+"ind": "Menemukan informasi tersurat",
+"hlm": "45",
+"fb": "Tokoh dari Betawi menulis cerita pendek tentang kehidupan di Jakarta, yang membuatnya lebih percaya diri."
+},
+{
+"q": "Apa yang dilakukan tokoh dari Sunda agar semua kegiatannya berjalan lancar?",
+"o": [
+"Bermain sepanjang hari",
+"Meminta orang tua mengatur waktunya",
+"Mengerjakan semua tugas di malam hari",
+"Membuat jadwal kegiatan harian"
+],
+"a": 3,
+"ind": "Memahami cara mengatur waktu",
+"hlm": "47",
+"fb": "Tokoh dari Sunda sering membuat jadwal kegiatan harian agar semuanya bisa berjalan dengan lancar."
+},
+{
+"q": "\"Mandiri bukan berarti kita tidak butuh orang lain, tapi kita belajar untuk ...\" Lanjutan kalimat yang tepat sesuai komik adalah ...",
+"o": [
+"bertanggung jawab atas diri kita sendiri",
+"menjauhi teman-teman",
+"menang dari orang lain",
+"tidak pernah meminta bantuan"
+],
+"a": 0,
+"ind": "Menyimpulkan makna mandiri",
+"hlm": "48",
+"fb": "Tokoh dari Papua berkata bahwa mandiri bukan berarti tidak butuh orang lain, tetapi belajar bertanggung jawab atas diri sendiri."
+},
+{
+"q": "Kamu mengalami kesulitan saat mengerjakan PR matematika. Sikap mandiri yang paling tepat adalah ...",
+"o": [
+"langsung meminta kakak mengerjakannya",
+"mencoba mengerjakan sendiri terlebih dahulu, lalu bertanya jika masih belum paham",
+"tidak mengerjakan PR tersebut",
+"menyalin jawaban teman keesokan harinya"
+],
+"a": 1,
+"ind": "Menerapkan sikap mandiri dalam situasi nyata",
+"hlm": "42",
+"fb": "Sikap mandiri berarti berusaha sendiri dahulu dan tahu kapan perlu meminta bantuan, seperti yang dilakukan tokoh dari Betawi."
+}
+],
+"tujuan": "Siswa dapat memahami arti mandiri dari berbagai sudut pandang tokoh, menemukan contoh sikap mandiri dalam cerita, dan merencanakan kegiatan mandiri untuk dirinya sendiri."
+},
+{
+"kode": "E",
+"judul": "Berkebhinekaan Global: Satu Dunia, Banyak Warna",
+"dimensi": "Berkebinekaan Global",
+"cover": "k51",
+"pages": [
+"k52",
+"k53",
+"k54",
+"k55",
+"k56",
+"k57",
+"k58",
+"k59",
+"k60"
+],
+"soal": [
+{
+"q": "Proyek bersama apa yang dibuat oleh anak-anak dalam Tema E?",
+"o": [
+"Lomba kebersihan antarkelas",
+"Acara berbagi makanan",
+"Pameran budaya dengan stan untuk setiap suku",
+"Kerja bakti di taman desa"
+],
+"a": 2,
+"ind": "Menemukan peristiwa utama",
+"hlm": "53",
+"fb": "Anak-anak membuat pameran budaya dengan stan untuk setiap suku agar setiap orang bisa belajar tentang budaya lain."
+},
+{
+"q": "Apa yang dimaksud dengan berkebinekaan global menurut komik?",
+"o": [
+"Menghargai keberagaman budaya, suku, dan agama di seluruh dunia",
+"Hanya menyukai budaya sendiri",
+"Membuat semua budaya menjadi sama",
+"Bepergian ke luar negeri"
+],
+"a": 0,
+"ind": "Memahami konsep berkebinekaan global",
+"hlm": "52",
+"fb": "Tokoh dari Betawi menjelaskan bahwa berkebinekaan global berarti menghargai keberagaman budaya, suku, dan agama di seluruh dunia."
+},
+{
+"q": "Budaya Aceh yang akan dipamerkan adalah ...",
+"o": [
+"angklung",
+"gambang kromong",
+"ukiran kayu",
+"tari Saman"
+],
+"a": 3,
+"ind": "Mengenal kosakata budaya",
+"hlm": "54",
+"fb": "Tokoh dari Aceh berkata bahwa Aceh punya budaya yang sangat kaya, salah satunya tari Saman."
+},
+{
+"q": "Gambang kromong adalah alat musik dari daerah ...",
+"o": [
+"Bali",
+"Betawi",
+"Sunda",
+"Papua"
+],
+"a": 1,
+"ind": "Mengenal kosakata budaya",
+"hlm": "54",
+"fb": "Tokoh dari Betawi menjelaskan bahwa gambang kromong adalah alat musik Betawi yang menggabungkan berbagai budaya di Jakarta."
+},
+{
+"q": "Betawi disebut unik karena menggabungkan budaya ...",
+"o": [
+"Bali, Papua, dan Aceh",
+"Sunda, Bali, dan Jawa",
+"Melayu, Cina, Arab, dan Jawa",
+"Eropa dan Amerika"
+],
+"a": 2,
+"ind": "Menemukan informasi tersurat",
+"hlm": "55",
+"fb": "Tokoh dari Betawi berkata, \"Betawi itu unik karena kami menggabungkan budaya Melayu, Cina, Arab, dan Jawa.\""
+},
+{
+"q": "Menurut tokoh dari Sunda, angklung adalah alat musik yang ...",
+"o": [
+"hanya dapat dimainkan oleh satu orang",
+"digunakan untuk upacara di Bali",
+"terbuat dari batu",
+"dapat dimainkan bersama-sama untuk menciptakan harmoni"
+],
+"a": 3,
+"ind": "Memahami makna simbol budaya",
+"hlm": "56",
+"fb": "Tokoh dari Sunda menjelaskan bahwa angklung bisa dimainkan bersama-sama untuk menciptakan harmoni."
+},
+{
+"q": "Tari Bali yang ditampilkan di pameran menggambarkan ...",
+"o": [
+"rasa syukur kepada alam dan pencipta",
+"peperangan zaman dahulu",
+"kegiatan berburu",
+"persiapan panen padi"
+],
+"a": 0,
+"ind": "Menemukan informasi tersurat",
+"hlm": "57",
+"fb": "Tokoh dari Bali menjelaskan bahwa tari Bali menggambarkan rasa syukur kepada alam dan pencipta."
+},
+{
+"q": "Tokoh dari Papua mengatakan bahwa mereka sering membuat ...",
+"o": [
+"kain tenun",
+"ukiran di kayu atau batu",
+"canang sari",
+"lukisan mural"
+],
+"a": 1,
+"ind": "Menemukan informasi tersurat",
+"hlm": "55",
+"fb": "Tokoh dari Papua berkata bahwa mereka punya simbol-simbol persatuan dan sering membuat ukiran di kayu atau batu."
+},
+{
+"q": "Seorang pengunjung bertanya, \"Bagaimana caranya supaya kita bisa lebih menghargai keberagaman di dunia ini?\" Jawaban tokoh dalam komik adalah ...",
+"o": [
+"Kita harus memilih teman yang sama dengan kita",
+"Kita cukup mengenal budaya sendiri",
+"Kita harus belajar memahami dan menghormati satu sama lain, apa pun perbedaannya",
+"Kita harus menghindari orang dari daerah lain"
+],
+"a": 2,
+"ind": "Memahami isi dialog",
+"hlm": "57",
+"fb": "Tokoh dari Betawi menjawab bahwa kita harus belajar memahami dan menghormati satu sama lain, apa pun perbedaan yang ada."
+},
+{
+"q": "Ada teman baru di kelasmu yang berasal dari daerah lain dan berbicara dengan logat yang berbeda. Sikap yang sesuai dengan pesan Tema E adalah ...",
+"o": [
+"menirukan logatnya untuk bercanda",
+"tidak mau duduk di dekatnya",
+"membiarkannya bermain sendirian",
+"mengajaknya berteman dan belajar tentang budayanya"
+],
+"a": 3,
+"ind": "Menerapkan sikap menghargai perbedaan",
+"hlm": "58–60",
+"fb": "Tema E mengajarkan kita untuk saling memahami, menghormati, dan belajar dari budaya lain."
+}
+],
+"tujuan": "Siswa dapat menemukan informasi tentang budaya dari berbagai daerah dalam cerita, memahami makna berkebinekaan global, dan menunjukkan sikap menghargai perbedaan."
+},
+{
+"kode": "F",
+"judul": "Kreatif dalam Keberagaman",
+"dimensi": "Kreatif",
+"cover": "k61",
+"pages": [
+"k62",
+"k63",
+"k64",
+"k65",
+"k66",
+"k67",
+"k68",
+"k69",
+"k70",
+"k71",
+"k72",
+"k73",
+"k74"
+],
+"soal": [
+{
+"q": "Apa tema proyek yang dikerjakan lima anak dalam Tema F?",
+"o": [
+"Berpikir Kritis",
+"Kreatif dalam Keberagaman",
+"Gotong Royong",
+"Hidup Mandiri"
+],
+"a": 1,
+"ind": "Menemukan gagasan utama",
+"hlm": "62",
+"fb": "Siti berkata, \"Tema kita adalah 'Kreatif dalam Keberagaman'.\""
+},
+{
+"q": "Karya apa yang ingin dibuat oleh Siti?",
+"o": [
+"Desain dengan elemen budaya Aceh, seperti ukiran, rumah adat, dan kain tenun",
+"Instalasi seni angklung",
+"Lukisan mural",
+"Topeng kayu"
+],
+"a": 0,
+"ind": "Menemukan informasi tersurat",
+"hlm": "62",
+"fb": "Siti ingin membuat desain dengan elemen-elemen budaya Aceh, seperti ukiran, rumah adat, dan kain tenun."
+},
+{
+"q": "Karya apa yang dibuat oleh Asep?",
+"o": [
+"Patung kayu",
+"Topeng Papua",
+"Instalasi seni dari angklung",
+"Cerita pendek"
+],
+"a": 2,
+"ind": "Menemukan informasi tersurat",
+"hlm": "63",
+"fb": "Asep membuat instalasi seni dari angklung, alat musik khas Sunda yang bisa dimainkan bersama."
+},
+{
+"q": "Lukisan mural yang dibuat Fatimah menunjukkan ...",
+"o": [
+"keindahan alam Bali",
+"kehidupan di hutan Papua",
+"rumah adat Aceh",
+"berbagai budaya di Jakarta, seperti Betawi, Cina, Arab, dan Jawa"
+],
+"a": 3,
+"ind": "Menemukan informasi tersurat",
+"hlm": "63",
+"fb": "Fatimah membuat lukisan mural yang menunjukkan berbagai budaya di Jakarta, seperti Betawi, Cina, Arab, dan Jawa."
+},
+{
+"q": "Komang membuat karya berupa ...",
+"o": [
+"topeng dari kayu",
+"patung dari kayu yang terinspirasi seni Bali dan alam sekitar",
+"lukisan mural",
+"desain ukiran Aceh"
+],
+"a": 1,
+"ind": "Menemukan informasi tersurat",
+"hlm": "63",
+"fb": "Komang membuat patung dari kayu yang terinspirasi oleh seni Bali dan alam di sekitarnya."
+},
+{
+"q": "Menurut tokoh dari Papua, topeng yang dibuatnya adalah lambang ...",
+"o": [
+"keberanian, kekuatan, dan keberagaman budaya Papua",
+"kesedihan dan kemarahan",
+"kekayaan dan kemewahan",
+"perlombaan dan kemenangan"
+],
+"a": 0,
+"ind": "Memahami makna karya",
+"hlm": "66",
+"fb": "Tokoh dari Papua berkata bahwa topeng ini adalah lambang keberanian, kekuatan, dan keberagaman budaya Papua."
+},
+{
+"q": "Siti meminta Asep membantu menggambar pola, dan Fatimah menambahkan detail pada karyanya. Peristiwa ini menunjukkan bahwa ...",
+"o": [
+"setiap anak harus bekerja sendiri",
+"karya terbaik dibuat oleh satu orang",
+"saling membantu membuat hasil karya menjadi lebih baik",
+"mereka tidak bisa menyelesaikan karya sendiri"
+],
+"a": 2,
+"ind": "Menafsirkan peristiwa dalam cerita",
+"hlm": "65",
+"fb": "Komang berkata, \"Kita memang bisa saling membantu agar hasilnya lebih baik.\""
+},
+{
+"q": "Komang berkata, \"Seni adalah bahasa universal.\" Maksud kalimat tersebut adalah ...",
+"o": [
+"seni hanya bisa dipahami oleh seniman",
+"seni harus menggunakan bahasa Inggris",
+"setiap daerah memiliki seni yang sama",
+"seni dapat menghubungkan semua orang tanpa membeda-bedakan"
+],
+"a": 3,
+"ind": "Menafsirkan makna dialog",
+"hlm": "69",
+"fb": "Komang menjelaskan bahwa seni bisa menghubungkan kita semua tanpa ada perbedaan."
+},
+{
+"q": "Apa pesan seorang pengunjung kepada anak-anak di akhir pameran?",
+"o": [
+"Agar mereka berhenti membuat karya",
+"Karya mereka mengajarkan untuk lebih mencintai budaya sendiri dan budaya orang lain, serta agar terus berkarya",
+"Agar mereka menjual karyanya",
+"Agar mereka hanya membuat karya dari budaya sendiri"
+],
+"a": 1,
+"ind": "Memahami isi dialog",
+"hlm": "70",
+"fb": "Pengunjung berkata, \"Karya kalian mengajarkan kami untuk lebih mencintai budaya sendiri dan budaya orang lain. Teruskan berkarya!\""
+},
+{
+"q": "Mengapa kreativitas menjadi lebih kuat jika kita saling mendukung?",
+"o": [
+"Karena ide-ide yang berbeda dapat digabungkan dan saling melengkapi",
+"Karena pekerjaan menjadi lebih sedikit",
+"Karena tidak perlu berpikir sendiri",
+"Karena karya akan lebih cepat dijual"
+],
+"a": 0,
+"ind": "Menyimpulkan amanat cerita",
+"hlm": "64–72",
+"fb": "Dalam cerita, anak-anak dari budaya berbeda saling berbagi ide dan membantu, sehingga karya mereka menjadi lebih baik dan bermakna."
+}
+],
+"tujuan": "Siswa dapat menemukan karya yang dibuat setiap tokoh beserta maknanya, memahami bahwa kreativitas dapat lahir dari keberagaman, serta merancang karya kreatif sendiri."
+}
+]
