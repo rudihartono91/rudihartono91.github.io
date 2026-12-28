@@ -435,6 +435,8 @@ nav button:nth-of-type(1){--nk:#f08a1c}nav button:nth-of-type(2){--nk:#0f9db0}na
   <select id="kelas"><option value="">Pilih Kelas</option><option>Kelas I</option><option>Kelas II</option><option>Kelas III</option><option>Kelas IV</option><option>Kelas V</option><option>Kelas VI</option></select>
   <label for="sekolah">Nama Sekolah</label>
   <input id="sekolah" autocomplete="organization" placeholder="Contoh: SDN Slipi 15" maxlength="60">
+  <label for="guru">Nama Guru <span style="font-weight:600;color:var(--mut)">(boleh dikosongkan)</span></label>
+  <input id="guru" autocomplete="off" placeholder="Nama guru kelas atau guru pembimbing" maxlength="60">
   <p class="err" id="pfErr"></p>
   <div class="two"><button type="button" class="ghost" id="pfBatal">Batal</button><button type="submit" id="pfGo" style="background:var(--pu);color:var(--puink)">Mulai Quiz</button></div>
  </form>
@@ -544,7 +546,7 @@ const STEPS=[
  ['#3b9bd6','<path d="M3 5.5C3 4.7 3.7 4 4.5 4H10c1 0 1.6.4 2 1 .4-.6 1-1 2-1h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H14c-.8 0-1.3.3-1.6 1h-.8c-.3-.7-.8-1-1.6-1H4.5C3.7 19 3 18.3 3 17.5z"/>','Baca halaman demi halaman','Geser layar atau tekan tombol panah oranye untuk pindah halaman. <em>Kaca pembesar</em> memperbesar gambar, tombol <em>kotak-kotak</em> membuka daftar halaman.'],
  ['#8b62e0','<path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/>','Selesaikan komiknya','Di halaman terakhir, tekan tombol ungu <em>Selesai</em>. Kamu kembali ke halaman tema, dan tombol <em>Kerjakan Quiz</em> di bawah tombol Baca kini terbuka dan berkedip.'],
  ['#7a5af0','<path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1.5 4v2h7V7zm0 4v2h7v-2zm0 4v2h4.5v-2z"/>','Tombol Kerjakan Quiz','Tombol ini ada di halaman tema, tepat di bawah tombol Baca. Sebelum komik selesai dibaca, tombolnya <em>abu-abu dan terkunci</em>. Setelah selesai, tombolnya <em>ungu dan terbuka</em>. Gunakan tombol ini untuk <em>memulai</em> kuis, <em>melanjutkan</em> kuis yang terhenti, atau <em>mengulang</em> kuis untuk menambah bintang tanpa membaca ulang komik.'],
- ['#e0578d','<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-8 1.7-8 5v1h16v-1c0-3.3-4.7-5-8-5z"/>','Isi nama, kelas, dan sekolah','Di halaman tema, tekan <em>Kerjakan Quiz</em>. Tulis namamu, pilih kelas, tulis <em>nama sekolah</em>, lalu tekan <em>Mulai Quiz</em>. Nama dan sekolahmu akan tercantum di sertifikat.'],
+ ['#e0578d','<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-8 1.7-8 5v1h16v-1c0-3.3-4.7-5-8-5z"/>','Isi nama, kelas, dan sekolah','Di halaman tema, tekan <em>Kerjakan Quiz</em>. Tulis namamu, pilih kelas, tulis <em>nama sekolah</em>, lalu tekan <em>Mulai Quiz</em>. Nama guru boleh diisi atau dikosongkan. Nama, sekolah, dan nama gurumu akan tercantum di sertifikat.'],
  ['#f08a1c','<path d="M5 3h11l4 4v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 6v2h8V9zm0 4v2h8v-2zm0 4v2h5v-2z"/>','Kerjakan 10 soal','Pilih satu jawaban di setiap soal. Jawaban benar ditandai <em>hijau</em>, yang salah <em>merah</em>. Skor dan pesan semangat muncul di akhir; tekan <em>Ulangi</em> untuk mencoba lagi.'],
  ['#3fb36b','<path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4v4h4M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>','Koleksi dan Riwayat','<em>Koleksi</em> menyimpan komik yang belum selesai dibaca. <em>Riwayat</em> menyimpan kuis yang belum selesai dan skor yang pernah kamu raih.'],
  ['#d29a00','<path d="M12 2.5 14.9 8.6l6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/>','Kumpulkan bintang','Setiap kuis memberi bintang: skor <em>90–100 = 3 bintang</em>, <em>70–80 = 2 bintang</em>, di bawahnya <em>1 bintang</em>. Bintang terbaikmu tampil di kartu tema. Ulangi kuis untuk menambah bintang.'],
@@ -626,20 +628,28 @@ async function certPNG(){
  const TKF=['t_hasan','t_siti','t_fatimah','t_asep','t_komang','t_yohan'];
  for(let i=0;i<6;i++){const left=i<3,cx=left?262:W-262,cy=500+(i%3)*165;try{const im=await loadImg('img/'+TKF[i]+'.webp');x.save();x.fillStyle='#fff';x.shadowColor='rgba(35,29,87,.25)';x.shadowBlur=12;x.beginPath();x.arc(cx,cy,66,0,7);x.fill();x.restore();x.save();x.beginPath();x.arc(cx,cy,60,0,7);x.clip();x.drawImage(im,cx-60,cy-60,120,120);x.restore();x.lineWidth=6;x.strokeStyle=CD[i];x.beginPath();x.arc(cx,cy,63,0,7);x.stroke()}catch(e){}}
  /* badges */
- const by=ny+335,bw=232,gap=14,sx=W/2-(6*bw+5*gap)/2;
+ const by=ny+298,bw=232,gap=14,sx=W/2-(6*bw+5*gap)/2;
  for(let i=0;i<6;i++){const cx=sx+i*(bw+gap)+bw/2;
   x.fillStyle=CD[i];[[-1],[1]].forEach(([d])=>{x.beginPath();x.moveTo(cx+d*10,by+20);x.lineTo(cx+d*34,by+76);x.lineTo(cx+d*22,by+68);x.lineTo(cx+d*14,by+84);x.lineTo(cx+d*-4,by+30);x.closePath();x.fill()});
   x.fillStyle=goldG(cx-52,by-52,cx+52,by+52);x.beginPath();x.arc(cx,by,52,0,7);x.fill();x.fillStyle=CD[i];x.beginPath();x.arc(cx,by,43,0,7);x.fill();
   try{const svg=IC[i].replace('fill="currentColor"','fill="#ffffff" width="50" height="50"').replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ');const im=await loadImg('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg));x.drawImage(im,cx-25,cy0(by)-25,50,50)}catch(e){}
   x.fillStyle=TK[i];x.font=F(600,25);x.fillText(BADGE[i],cx,by+118);const st=starOf(best(T[i].kode));x.fillStyle='#e9a400';x.font=N(800,27);x.fillText('★'.repeat(st)+'☆'.repeat(3-st),cx,by+152)}
  function cy0(v){return v}
- /* footer: date | seal | developer */
- const fy=H-P-70;
- x.fillStyle='#4a4560';x.font=N(800,30);x.fillText(new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),480,fy);x.strokeStyle='#bfb6d6';x.lineWidth=2;x.beginPath();x.moveTo(330,fy-44);x.lineTo(630,fy-44);x.stroke();x.fillStyle='#8f8aa6';x.font=N(700,22);x.fillText('TANGGAL',480,fy+32);
- x.fillStyle='#4a4560';x.font=N(800,28);x.fillText('Dr. (Cand.) Rudi Hartono, M.Pd.',W-480,fy);x.beginPath();x.moveTo(W-660,fy-44);x.lineTo(W-300,fy-44);x.stroke();x.fillStyle='#8f8aa6';x.font=N(700,22);x.fillText('PENGEMBANG',W-480,fy+32);
+ /* footer: guru | seal+date | developer */
+ const fy=H-P-65,lx=470,rx2=W-470;
+ x.strokeStyle='#9d94bd';x.lineWidth=2;
+ x.fillStyle='#8f8aa6';x.font=N(700,22);x.fillText('GURU KELAS',lx,fy-128);
+ x.beginPath();x.moveTo(lx-190,fy-38);x.lineTo(lx+190,fy-38);x.stroke();
+ if(S.profil.guru){let gf=28;x.font=N(800,gf);while(x.measureText(S.profil.guru).width>380&&gf>18){gf-=2;x.font=N(800,gf)}x.fillStyle='#4a4560';x.fillText(S.profil.guru,lx,fy)}else{x.fillStyle='#b3acc8';x.font=N(700,26);x.fillText('( ................................ )',lx,fy)}
+ x.fillStyle='#8f8aa6';x.font=N(700,20);x.fillText('tanda tangan & nama terang',lx,fy+28);
+ x.fillStyle='#8f8aa6';x.font=N(700,22);x.fillText('PENGEMBANG',rx2,fy-128);
+ x.beginPath();x.moveTo(rx2-190,fy-38);x.lineTo(rx2+190,fy-38);x.stroke();
+ x.fillStyle='#4a4560';x.font=N(800,27);x.fillText('Dr. (Cand.) Rudi Hartono, M.Pd.',rx2,fy);
+ x.fillStyle='#8f8aa6';x.font=N(700,20);x.fillText('E-Comic NusaKids Education',rx2,fy+28);
+ x.fillStyle='#4a4560';x.font=N(800,24);x.fillText(new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),W/2,fy+30);
  /* seal */
- const sx0=W/2,sy0=fy-14,sr=78;x.save();x.translate(sx0,sy0);x.fillStyle=goldG(-sr,-sr,sr,sr);x.beginPath();for(let k=0;k<48;k++){const a=k*Math.PI/24,r=k%2?sr:sr-9;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.closePath();x.fill();x.fillStyle=IND;x.beginPath();x.arc(0,0,sr-20,0,7);x.fill();x.strokeStyle=GOLD2;x.lineWidth=2;x.beginPath();x.arc(0,0,sr-27,0,7);x.stroke();
- x.fillStyle=GOLD2;x.font=F(700,40);x.fillText('6/6',0,8);x.font=F(600,15);x.fillText('LENCANA',0,32);x.font=N(800,20);x.fillText('★ ★ ★',0,-24);x.restore();
+ const sx0=W/2,sy0=fy-66,sr=70;x.save();x.translate(sx0,sy0);x.fillStyle=goldG(-sr,-sr,sr,sr);x.beginPath();for(let k=0;k<48;k++){const a=k*Math.PI/24,r=k%2?sr:sr-9;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.closePath();x.fill();x.fillStyle=IND;x.beginPath();x.arc(0,0,sr-20,0,7);x.fill();x.strokeStyle=GOLD2;x.lineWidth=2;x.beginPath();x.arc(0,0,sr-27,0,7);x.stroke();
+ x.fillStyle=GOLD2;x.font=F(700,34);x.fillText('6/6',0,9);x.font=F(600,12);x.fillText('LENCANA',0,28);x.font=N(800,16);x.fillText('★ ★ ★',0,-20);x.restore();
  return new Promise(ok=>cv.toBlob(ok,'image/png'));
 }
 async function dlCert(btn){btn.disabled=true;const old=btn.innerHTML;btn.textContent='Menyiapkan sertifikat…';
@@ -747,7 +757,7 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor
 let pfEdit=false;
 function editProfil(){askProfil();pfEdit=true;$('pfGo').textContent='Simpan';$('pfSub').textContent='Lengkapi data untuk sertifikatmu.';}
 function askProfil(){
- pfEdit=false;$('pfGo').textContent='Mulai Quiz';$('pfSub').textContent='Isi nama, kelas, dan sekolahmu dulu, ya.';$('nama').value=S.profil.nama||'';$('kelas').value=S.profil.kelas||'';$('sekolah').value=S.profil.sekolah||'';$('pfErr').textContent='';
+ pfEdit=false;$('pfGo').textContent='Mulai Quiz';$('pfSub').textContent='Isi nama, kelas, dan sekolahmu dulu, ya.';$('nama').value=S.profil.nama||'';$('kelas').value=S.profil.kelas||'';$('sekolah').value=S.profil.sekolah||'';$('guru').value=S.profil.guru||'';$('pfErr').textContent='';
  $('profil').classList.add('on');setTimeout(()=>$('nama').focus(),50);
 }
 function startKuis(){
@@ -828,7 +838,7 @@ $('pfForm').addEventListener('submit',e=>{
  const n=$('nama').value.trim(),k=$('kelas').value;
  if(!n||!k){$('pfErr').textContent='Nama dan kelas wajib diisi.';return}
  const sk=$('sekolah').value.trim();if(!sk){$('pfErr').textContent='Nama sekolah wajib diisi.';return}
- S.profil={nama:n,kelas:k,sekolah:sk};$('profil').classList.remove('on');if(pfEdit){save();drawPaspor();return}startKuis();
+ S.profil={nama:n,kelas:k,sekolah:sk,guru:$('guru').value.trim()};$('profil').classList.remove('on');if(pfEdit){save();drawPaspor();return}startKuis();
 });
 $('tutupKuis').onclick=()=>{stopSpeak();save();openTema(cur.kode)};
 $('lanjut').onclick=()=>{stopSpeak();nextQ()};
