@@ -239,7 +239,7 @@ nav button:nth-of-type(1){--nk:#f08a1c}nav button:nth-of-type(2){--nk:#0f9db0}na
   <ul>
    <li>Kemajuan baca dan skor kuis tersimpan di perangkat yang dipakai. Jika berganti perangkat, data mulai dari awal.</li>
    <li>Kuis sengaja tidak langsung muncul setelah komik selesai. Jeda ini bisa dipakai untuk membahas isi cerita bersama anak, lalu meminta anak menekan <b>Kerjakan Quiz</b> di halaman tema saat sudah siap.</li>
-   <li>Minta anak memotret layar hasil kuis sebagai bukti belajar.</li>
+   <li>Minta anak memotret layar hasil kuis sebagai bukti belajar. Sertifikat Sahabat Anak Nusantara bisa diunduh sebagai gambar dan dicetak.</li>
    <li>Di kelas, buka komik di papan interaktif, baca satu tema bersama, lalu kerjakan kuisnya bergiliran.</li>
    <li>Setiap tema yang selesai dibaca dan kuisnya dikerjakan memberi <b>lencana</b> di Paspor Nusantara. Skor 90 ke atas mendapat 3 bintang, 70–80 mendapat 2 bintang. Setelah enam lencana terkumpul, sertifikat bernama anak akan terbuka.</li>
    <li><b>Bantuan suara</b> (tombol <b>Bacakan soal</b> dan <b>Dengarkan</b>) disediakan untuk anak yang belum lancar membaca atau berkebutuhan khusus. Karena komik ini bertujuan menumbuhkan minat baca, halaman komik tidak dibacakan. Musik kecil juga berbunyi saat kuis selesai; sakelarnya (<b>Efek suara</b>) terpisah dari bantuan suara. Guru dapat mematikan keduanya di menu <b>Tentang</b>, misalnya saat pembelajaran membaca atau pengambilan data penelitian.</li>
@@ -547,7 +547,7 @@ const STEPS=[
  ['#d29a00','<path d="M12 2.5 14.9 8.6l6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/>','Kumpulkan bintang','Setiap kuis memberi bintang: skor <em>90–100 = 3 bintang</em>, <em>70–80 = 2 bintang</em>, di bawahnya <em>1 bintang</em>. Bintang terbaikmu tampil di kartu tema. Ulangi kuis untuk menambah bintang.'],
  ['#8b62e0','<circle cx="12" cy="9" r="6"/><path d="M8.5 14.2 7 22l5-2.6 5 2.6-1.5-7.8a7.9 7.9 0 0 1-7 0z" opacity=".55"/>','Dapatkan lencana','Selesaikan komik <em>dan</em> kerjakan kuisnya untuk mendapat lencana tema, misalnya <em>Sahabat Beriman</em> atau <em>Detektif Kritis</em>. Medali kecil muncul di kartu tema yang sudah berlencana.'],
  ['#0f9db0','<path d="M5 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5z" opacity=".45"/><path d="M5 3h2v18H5zM10 8h6v2h-6zm0 4h6v2h-6z"/>','Buka Paspor Nusantara','Tekan <em>Paspor Nusantara</em> di Beranda atau di menu Riwayat untuk melihat koleksi lencanamu dan berapa yang sudah terkumpul dari enam.'],
- ['#f08a1c','<path d="M4 4h16v12H4z" opacity=".4"/><path d="M4 4h16v2H4zm4 4h8v2H8zm-1 8h10l-2 4-3-1.5L9 20z"/>','Raih sertifikat','Setelah keenam lencana terkumpul, <em>Sertifikat Sahabat Anak Nusantara</em> dengan nama dan kelasmu akan terbuka di Paspor Nusantara. Potret layarnya dan tunjukkan kepada guru atau orang tua.'],
+ ['#f08a1c','<path d="M4 4h16v12H4z" opacity=".4"/><path d="M4 4h16v2H4zm4 4h8v2H8zm-1 8h10l-2 4-3-1.5L9 20z"/>','Raih sertifikat','Setelah keenam lencana terkumpul, <em>Sertifikat Sahabat Anak Nusantara</em> dengan nama dan kelasmu akan terbuka di Paspor Nusantara. Tekan <em>Unduh Sertifikat</em> untuk menyimpannya sebagai gambar, lalu tunjukkan atau cetak untuk guru dan orang tua.'],
  ['#3b9bd6','<path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/>','Bantuan suara','Biasakan <em>membaca sendiri</em> dulu, ya! Jika ada soal yang sulit dibaca, tekan <em>Bacakan soal</em> untuk mendengar soal dan pilihan jawabannya. Di profil tokoh, tekan <em>Dengarkan</em> untuk mendengar perkenalan tokoh. Tekan sekali lagi untuk berhenti. Halaman komik sengaja tidak dibacakan agar kamu berlatih membaca.'],
  ['#f5a524','<path d="M9 3v10.6A4 4 0 1 0 11 17V7h8V3z"/>','Musik kemenangan','Setelah soal ke-10 dijawab, akan terdengar <em>musik kemenangan</em> bersama hasil kuismu. <em>1 bintang</em>: nada lembut penyemangat. <em>2 bintang</em>: nada ceria. <em>3 bintang</em>: musik paling meriah dengan bunyi gemerincing. Ayo kumpulkan 3 bintang! Musik ini bisa dinyalakan atau dimatikan lewat sakelar <em>Efek suara</em> di menu Tentang.'],
  ['#3fb36b','<path d="M7 7h10a5 5 0 0 1 0 10H7A5 5 0 0 1 7 7zm10 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z"/>','Menyalakan dan mematikan suara','Buka menu <em>Tentang</em> (ikon i di paling kanan bawah), lalu gulir ke kotak Cara menggunakan. Ada dua sakelar: <em>Bantuan suara</em> untuk tombol Bacakan soal dan Dengarkan, serta <em>Efek suara</em> untuk musik kemenangan. Sakelar <em>hijau</em> berarti aktif, <em>abu-abu</em> berarti mati.']];
@@ -575,12 +575,43 @@ const starsHTML=n=>[1,2,3].map(i=>STAR.replace('F',i<=n?'#ffc93c':'#e3e0ef').rep
 function best(k){let b=-1;S.hasil.forEach(r=>{if(r.k===k&&r.skor>b)b=r.skor});return b}
 const starOf=sk=>sk<0?0:sk>=90?3:sk>=70?2:1;
 const hasBadge=k=>!!(S.prog[k]?.done&&best(k)>=0);
+function loadImg(src){return new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=src})}
+async function certPNG(){
+ const W=2000,H=1414,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+ try{await document.fonts.load('700 40px Fredoka');await document.fonts.load('600 40px Fredoka')}catch(e){}
+ const F=(w,px)=>`${w} ${px}px Fredoka, Baloo, sans-serif`,N=(w,px)=>`${w} ${px}px Nunito, sans-serif`;
+ const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#fff7e6');g.addColorStop(.5,'#fffdf7');g.addColorStop(1,'#f3ecff');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.globalAlpha=.35;[[160,170,190,'#ffc99a'],[1850,230,210,'#b6def5'],[140,1250,220,'#b9ecc8'],[1860,1230,200,'#ffbfd6'],[1000,-60,160,'#fde89a'],[1000,1480,160,'#d7c4fb']].forEach(([cx,cy,r,c])=>{x.fillStyle=c;x.beginPath();x.arc(cx,cy,r,0,7);x.fill()});x.globalAlpha=1;
+ const rr=(X,Y,w,h,r)=>{x.beginPath();x.roundRect(X,Y,w,h,r)};
+ x.lineWidth=14;x.strokeStyle='#d29a00';rr(50,50,W-100,H-100,40);x.stroke();x.lineWidth=4;rr(84,84,W-168,H-168,28);x.stroke();
+ x.textAlign='center';x.textBaseline='alphabetic';
+ try{const lg=await loadImg('img/logo.webp');x.save();x.beginPath();x.arc(W/2,215,85,0,7);x.closePath();x.fillStyle='#fff';x.fill();x.clip();x.drawImage(lg,W/2-85,130,170,170);x.restore();x.lineWidth=6;x.strokeStyle='#d29a00';x.beginPath();x.arc(W/2,215,85,0,7);x.stroke()}catch(e){}
+ x.fillStyle='#8a6a00';x.font=F(600,34);x.fillText('E-COMIC NUSAKIDS EDUCATION',W/2,360);
+ x.fillStyle='#a34d00';x.font=F(700,92);x.fillText('Sertifikat Sahabat Anak Nusantara',W/2,470);
+ x.fillStyle='#4a4560';x.font=N(600,36);x.fillText('Dengan bangga diberikan kepada',W/2,560);
+ const nm=S.profil.nama||'Sahabat NusaKids';let fs=110;x.font=F(700,fs);while(x.measureText(nm).width>1500&&fs>60){fs-=6;x.font=F(700,fs)}
+ x.fillStyle='#26215c';x.fillText(nm,W/2,690);const nw=Math.min(1560,x.measureText(nm).width+120);x.strokeStyle='#d29a00';x.lineWidth=5;x.beginPath();x.moveTo(W/2-nw/2,725);x.lineTo(W/2+nw/2,725);x.stroke();
+ x.fillStyle='#4a4560';x.font=N(700,38);if(S.profil.kelas)x.fillText(S.profil.kelas,W/2,790);
+ x.font=N(600,34);x.fillText('telah menyelesaikan keenam tema komik dan mengumpulkan',W/2,860);x.fillText('semua lencana Paspor Nusantara.',W/2,908);
+ const bw=270,gap=20,sx=W/2-(6*bw+5*gap)/2;
+ for(let i=0;i<6;i++){const cx=sx+i*(bw+gap)+bw/2,cy=1030;x.fillStyle=CD[i];x.beginPath();x.arc(cx,cy,58,0,7);x.fill();x.lineWidth=6;x.strokeStyle='#fff';x.stroke();
+  try{const svg=IC[i].replace('fill="currentColor"','fill="#ffffff" width="64" height="64"').replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ');const im=await loadImg('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg));x.drawImage(im,cx-32,cy-32,64,64)}catch(e){}
+  x.fillStyle=TK[i];x.font=F(600,27);x.fillText(BADGE[i],cx,1126);const st=starOf(best(T[i].kode));x.fillStyle='#e9a400';x.font=N(800,30);x.fillText('★'.repeat(st)+'☆'.repeat(3-st),cx,1168)}
+ const d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+ x.fillStyle='#4a4560';x.font=N(700,32);x.fillText(d,W/2,1262);
+ x.fillStyle='#8f8aa6';x.font=N(600,24);x.fillText('rudihartono.net/nusakids',W/2,1306);
+ return new Promise(ok=>cv.toBlob(ok,'image/png'));
+}
+async function dlCert(btn){btn.disabled=true;const old=btn.innerHTML;btn.textContent='Menyiapkan sertifikat…';
+ try{const b=await certPNG(),fn='Sertifikat_Sahabat_Anak_Nusantara_'+(S.profil.nama||'NusaKids').replace(/[^\w]+/g,'_')+'.png';
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ btn.disabled=false;btn.innerHTML=old}catch(e){btn.disabled=false;btn.textContent='Gagal, tekan untuk coba lagi'}}
 function drawPaspor(){
  const got=T.filter(t=>hasBadge(t.kode)).length;
  $('ppBar').style.width=(got/6*100)+'%';$('ppTxt').textContent=got+' dari 6 lencana terkumpul';
  $('bgGrid').innerHTML=T.map((t,i)=>{const on=hasBadge(t.kode),st=starOf(best(t.kode));return `<div class="bdg${on?' on':''}" style="--c:${C[i]};--cd:${CD[i]};--tk:${TK[i]}"><span class="md">${on?IC[i]:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 9V7A5 5 0 0 0 7 7v2a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2zM9 7a3 3 0 0 1 6 0v2H9z"/></svg>'}</span><b>${BADGE[i]}</b><small>${on?'Tema '+t.kode+' · '+st+' bintang':'Tema '+t.kode+' · terkunci'}</small></div>`}).join('');
  if(got===6){const nm=esc(S.profil.nama||'Sahabat NusaKids'),d=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
-  $('certBox').innerHTML=`<div class="cert"><h2>Sertifikat Sahabat Anak Nusantara</h2><p>Diberikan kepada</p><div class="nm">${nm}</div><p>${S.profil.kelas?esc(S.profil.kelas)+' · ':''}telah menyelesaikan keenam tema E-Comic NusaKids Education dan mengumpulkan semua lencana Paspor Nusantara.</p><div class="cs">${CD.map((c,i)=>`<span style="background:${c}">${IC[i]}</span>`).join('')}</div><p><b>${d}</b></p><p style="font-size:13px;color:#76748f">Potret layar sertifikat ini dan tunjukkan kepada guru atau orang tuamu.</p></div>`}
+  $('certBox').innerHTML=`<div class="cert"><h2>Sertifikat Sahabat Anak Nusantara</h2><p>Diberikan kepada</p><div class="nm">${nm}</div><p>${S.profil.kelas?esc(S.profil.kelas)+' · ':''}telah menyelesaikan keenam tema E-Comic NusaKids Education dan mengumpulkan semua lencana Paspor Nusantara.</p><div class="cs">${CD.map((c,i)=>`<span style="background:${c}">${IC[i]}</span>`).join('')}</div><p><b>${d}</b></p><p style="font-size:13px;color:#76748f">Unduh sertifikat ini dan tunjukkan kepada guru atau orang tuamu.</p></div><button class="btn or" id="certDl" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16 6.3 10.3l1.4-1.4 3.3 3.3zM4 18h16v2H4z"/></svg>Unduh Sertifikat</button>`}
  else $('certBox').innerHTML=`<div class="lock">Kumpulkan keenam lencana untuk membuka <b>Sertifikat Sahabat Anak Nusantara</b> dengan namamu.</div>`;
 }
 function pasCount(){const el=$('pasCount');if(el&&T.length)el.textContent=T.filter(t=>hasBadge(t.kode)).length+'/6'}
@@ -729,6 +760,7 @@ document.addEventListener('click',e=>{
  else if(b.dataset.kuis){cur=tByK(b.dataset.kuis);openTema(cur.kode);runKuis();const q=S.kuis[cur.kode];if(q.answered===q.i){q.i<9?(q.i++,delete q.answered,save(),drawQ()):done()}}
  else if(b.hasAttribute('data-back'))go('daftar-tema');
  else if(b.classList.contains('opt')&&!b.disabled)answer(b);
+ else if(b.id==='certDl')dlCert(b);
 });
 $('mulaiBtn').onclick=()=>go('beranda');
 $('guideBtn2').onclick=()=>go('petunjuk');
