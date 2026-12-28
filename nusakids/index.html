@@ -474,6 +474,7 @@ nav button:nth-of-type(1){--nk:#f08a1c}nav button:nth-of-type(2){--nk:#0f9db0}na
   </div>
  </div>
 </div>
+<div class="dlg" id="certView" role="dialog" aria-modal="true" aria-label="Sertifikat"><div class="box" style="max-width:560px"><img id="cvImg" alt="Sertifikat Sahabat Anak Nusantara" style="width:100%;border-radius:12px;display:block"><p style="font-size:14px;margin:12px 0">Tekan lama gambar (di HP) atau klik kanan lalu pilih <b>Simpan gambar</b> (di laptop) untuk menyimpan sertifikat.</p><button class="btn pu" id="cvTutup">Tutup</button></div></div>
 <div class="dlg" id="selesai" role="dialog" aria-modal="true" aria-labelledby="slH">
  <div class="box">
   <h2 id="slH">Komik selesai dibaca!</h2>
@@ -604,7 +605,10 @@ async function certPNG(){
 }
 async function dlCert(btn){btn.disabled=true;const old=btn.innerHTML;btn.textContent='Menyiapkan sertifikat…';
  try{const b=await certPNG(),fn='Sertifikat_Sahabat_Anak_Nusantara_'+(S.profil.nama||'NusaKids').replace(/[^\w]+/g,'_')+'.png';
-  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  let done=false;
+  if(window.claude&&window.claude.use){try{const dl=await Promise.race([window.claude.use('downloads'),new Promise(r=>setTimeout(()=>r(null),4000))]);if(dl){await dl.save({filename:fn,data:b});done=true}}catch(e){if(e&&/declin|cancel|abort/i.test(e.code||e.name||e.message||''))done=true}}
+  if(!done&&!window.claude){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);done=true}
+  if(!done){const u=URL.createObjectURL(b);$('cvImg').src=u;$('certView').classList.add('on')}
  btn.disabled=false;btn.innerHTML=old}catch(e){btn.disabled=false;btn.textContent='Gagal, tekan untuk coba lagi'}}
 function drawPaspor(){
  const got=T.filter(t=>hasBadge(t.kode)).length;
@@ -761,6 +765,7 @@ document.addEventListener('click',e=>{
  else if(b.hasAttribute('data-back'))go('daftar-tema');
  else if(b.classList.contains('opt')&&!b.disabled)answer(b);
  else if(b.id==='certDl')dlCert(b);
+ else if(b.id==='cvTutup')$('certView').classList.remove('on');
 });
 $('mulaiBtn').onclick=()=>go('beranda');
 $('guideBtn2').onclick=()=>go('petunjuk');
